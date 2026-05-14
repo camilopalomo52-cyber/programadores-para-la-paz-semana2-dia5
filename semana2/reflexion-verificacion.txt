@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Camilo palomo 
+Fecha: 12 de mayo del 2026
+Nombre de la rama: CAMILO-PALOMO
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,39 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta: 
+1.!No se debe compartir cualquier información sin verificar porque podemos convertirnos en promotores de mentiras sin darnos cuenta.
+La desinformación se propaga muy rápido en redes sociales y puede causar daños graves.
+Una noticia falsa puede afectar la reputación de personas inocentes.
+También puede generar pánico, miedo y decisiones equivocadas en la comunidad.
+Verificar la información es una responsabilidad que todos tenemos como ciudadanos digitales.
+Si no verificamos, contribuimos al problema aunque no sea nuestra intención.
+Las fuentes confiables siempre deben ser el primer paso antes de compartir algo.
+Por eso es importante pensar dos veces antes de darle clic a compartir.
+
+2 La verificación responsable protege a la comunidad porque evita que rumores falsos se conviertan en verdades.
+Cuando las personas verifican antes de compartir, reducen la desinformación colectiva.
+Una comunidad bien informada toma mejores decisiones y es más difícil de manipular.
+La verificación genera confianza entre los miembros de la comunidad.
+Evita divisiones y conflictos causados por información incorrecta.
+Protege especialmente a los más vulnerables que no saben distinguir lo falso de lo verdadero.
+Fomenta una cultura de responsabilidad y respeto en el entorno digital.
+Así, verificar no es solo un hábito personal sino un acto de cuidado hacia los demás.
+
+3.!La accesibilidad es una forma de inclusión digital porque permite que todas las personas puedan usar la tecnología.
+Sin accesibilidad, las personas con discapacidades quedan excluidas del mundo digital.
+Los adultos mayores también necesitan diseños simples, claros y fáciles de navegar.
+Las personas con poca experiencia tecnológica también merecen acceder a la información.
+Un sitio accesible usa lenguaje sencillo, colores adecuados y botones bien visibles.
+La inclusión digital significa que nadie debe quedarse fuera por su condición física o social.
+Diseñar con accesibilidad es un acto de respeto hacia la diversidad humana.
+Por eso accesibilidad e inclusión digital son conceptos que siempre van juntos.
+
+4.!El formulario "Participa" tiene una relación directa con la participación ciudadana porque da voz a la comunidad.
+Permite que cualquier persona exprese sus ideas, propuestas y necesidades de forma organizada.
+Es una herramienta que conecta a los ciudadanos con quienes toman decisiones.
+Facilita la participación de personas que no pueden asistir a reuniones presenciales.
+Fortalece la democracia porque todos pueden opinar sin importar su ubicación.
+Es un ejemplo claro de cómo la tecnología puede usarse para el bien común.
+Un formulario accesible garantiza que más personas puedan participar sin barreras.
+Así, lo digital se convierte en un puente entre la comunidad y sus líderes.
